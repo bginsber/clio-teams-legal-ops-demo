@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clio + Teams Legal Ops Automation Demo</title>
+  <meta name="description" content="Static demo for estate-planning intake dashboards, Teams transcript AI consult scoring, and Zapier-style Clio workflow automation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Demo home">
+      <span class="brand-mark">LO</span>
+      <span><strong>Legal Ops</strong><em>automation sample</em></span>
+    </a>
+    <nav aria-label="Demo sections">
+      <a href="#dashboards">Dashboards</a>
+      <a href="#coaching">AI scoring</a>
+      <a href="#handoff">Workflow</a>
+      <a href="#mapping">API map</a>
+    </nav>
+    <a class="nav-cta" href="#why-ben">Why Ben</a>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow">Modeled on a growing estate-planning firm using Clio, Microsoft 365, Zapier, and AI</p>
+        <h1>Clio + Teams Legal Ops Automation Demo</h1>
+        <p class="hero-subtitle">Sample workflow for estate-planning intake, leadership dashboards, and AI consult coaching.</p>
+        <p class="hero-proof">Designed by someone who has worked inside legal workflows, not just around them.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#dashboards">Start the walkthrough</a>
+          <a class="button secondary" href="#mapping">See technical mapping</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="60 second proof panel">
+        <div class="card-label">Leadership View</div>
+        <h2>What this answers in 60 seconds</h2>
+        <ul class="check-list">
+          <li>External Clio Grow + Manage visibility</li>
+          <li>Teams transcript scoring with cited moments</li>
+          <li>Zapier-style handoff gap monitor</li>
+          <li>Plain-English API path, no live auth assumed</li>
+        </ul>
+        <p class="sample-note">All names, matters, and operational facts below are sample data for demo purposes.</p>
+      </aside>
+    </section>
+
+    <section class="priority-strip section-shell" aria-label="Listing priorities">
+      <article><span>01</span><strong>External Dashboards</strong><p>Clio Grow pipeline, Manage matter status, conversion, value, and link health.</p></article>
+      <article><span>02</span><strong>AI Meeting Scoring Agent</strong><p>Teams transcript reviewed against an estate-planning consult rubric.</p></article>
+      <article><span>03</span><strong>Workflow Automation</strong><p>Low-risk handoffs and alerts for intake-to-matter gaps.</p></article>
+    </section>
+
+    <section class="section-shell build-first-section" aria-label="What I would build first">
+      <div class="build-first-copy">
+        <p class="eyebrow">What I’d build first</p>
+        <h2>Start read-only, then automate only what the workflow proves is safe</h2>
+        <p>Start read-only. Pull Grow leads and Manage matters into one dashboard, map the handoff fields, and identify where status, projected value, or follow-up ownership diverges. Once the source of truth is clear, add transcript scoring and safe write-backs as notes/tasks.</p>
+      </div>
+      <aside class="safe-write-card">
+        <p class="card-label">Safe write-back principle</p>
+        <h3>Reviewable artifacts first</h3>
+        <p>First version writes back only reviewable artifacts: draft notes, tasks, and alerts—not silent changes to core matter data.</p>
+      </aside>
+    </section>
+
+    <section id="dashboards" class="section-shell split-section">
+      <div class="section-heading">
+        <p class="eyebrow">01 · Intake-to-Matter Visibility</p>
+        <h2>External dashboards for Grow + Manage leadership reporting</h2>
+        <p>Sample Clio Grow and Manage data is reconciled into a calm operations view: who is moving, what is stuck, and where projected estate-planning value needs follow-up.</p>
+      </div>
+      <div class="dashboard-grid">
+        <article class="metric-card accent-navy"><p>Consults booked</p><strong>18</strong><span>+22% vs prior month</span></article>
+        <article class="metric-card accent-sage"><p>Questionnaire complete</p><strong>72%</strong><span>6 leads need a reminder</span></article>
+        <article class="metric-card accent-gold"><p>Projected plan value</p><strong>$84.5k</strong><span>Revocable trust + funding mix</span></article>
+        <article class="metric-card accent-warn"><p>Grow→Manage gaps</p><strong>3</strong><span>Requires staff review</span></article>
+      </div>
+      <div class="leadership-report">
+        <div class="report-header">
+          <div><p class="card-label">Leadership View</p><h3>Matter pipeline snapshot</h3></div>
+          <span class="pill">Sample data</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Stage</th><th>Estate-planning work</th><th>Count</th><th>Projected value</th><th>Health</th></tr></thead>
+            <tbody>
+              <tr><td>New lead</td><td>Will + powers of attorney inquiry</td><td>9</td><td>$18,400</td><td><span class="status sage">On track</span></td></tr>
+              <tr><td>Consult scheduled</td><td>Legacy planning consult</td><td>7</td><td>$27,200</td><td><span class="status gold">Watch</span></td></tr>
+              <tr><td>Hired in Grow</td><td>Revocable trust plan</td><td>4</td><td>$31,600</td><td><span class="status warn">Link check</span></td></tr>
+              <tr><td>Active matter</td><td>Trust funding / medical directives</td><td>11</td><td>$42,900</td><td><span class="status sage">Clear</span></td></tr>
+              <tr><td>Closing</td><td>Post-mortem valuation support</td><td>2</td><td>$12,000</td><td><span class="status navy">Attorney review</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="coaching" class="section-shell coaching-section">
+      <div class="section-heading narrow">
+        <p class="eyebrow">02 · Consult Coaching Report</p>
+        <h2>AI meeting scoring from Teams transcripts, with cited moments</h2>
+        <p>The agent reads a sample Teams transcript, scores against a legal consult rubric, and creates attorney-facing coaching notes—without inventing client facts. Outputs begin as reviewable draft notes, tasks, and alerts.</p>
+      </div>
+      <div class="coaching-grid">
+        <article class="score-card">
+          <div class="score-ring"><span>86</span><small>/100</small></div>
+          <h3>Legacy planning consult rubric</h3>
+          <p>Strong rapport, clear explanation of trust funding, and next-step clarity. Coaching opportunity: earlier confirmation of medical directive concerns.</p>
+          <div class="rubric-bars">
+            <label>Rapport + reassurance <span>92%</span></label><div><i style="width:92%"></i></div>
+            <label>Fact capture <span>84%</span></label><div><i style="width:84%"></i></div>
+            <label>Next-step clarity <span>88%</span></label><div><i style="width:88%"></i></div>
+            <label>Risk spotting <span>79%</span></label><div><i style="width:79%"></i></div>
+          </div>
+        </article>
+        <article class="transcript-card">
+          <p class="card-label">Cited transcript moments</p>
+          <blockquote><time>00:08:14</time> “We want the kids to avoid probate and understand what happens with the house.”</blockquote>
+          <blockquote><time>00:18:42</time> “Trust funding is the step that makes the plan work after signing.”</blockquote>
+          <blockquote><time>00:31:06</time> “After the questionnaire, we’ll prepare the revocable trust plan and powers of attorney.”</blockquote>
+          <div class="coach-note"><strong>Leadership coaching note:</strong> Add a checklist prompt to confirm medical directives before the fee conversation.</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="handoff" class="section-shell split-section">
+      <div class="section-heading">
+        <p class="eyebrow">03 · Workflow Handoff Monitor</p>
+        <h2>Zapier-style automation that catches quiet legal handoff gaps</h2>
+        <p>Designed for safe, reviewable operations: notify staff, draft Clio notes, and flag missing links before a client experience breaks down.</p>
+      </div>
+      <div class="handoff-board">
+        <article class="handoff-card"><span class="number">01</span><h3>Consult complete, no follow-up task</h3><p>Teams transcript exists, AI report ready, but no Clio Manage task assigned within 24 hours.</p><span class="action-pill">Sample suggested action · Draft task: trust funding follow-up</span></article>
+        <article class="handoff-card"><span class="number">02</span><h3>Hired in Grow, no Manage matter</h3><p>Lead is marked hired in Grow, but no linked Manage matter is visible.</p><span class="action-pill">Sample suggested action · Notify intake coordinator</span></article>
+        <article class="handoff-card"><span class="number">03</span><h3>AI report ready, not written to Clio note</h3><p>Coaching report stored in SharePoint; attorney summary note is queued for approval.</p><span class="action-pill">Sample suggested action · Prepare Clio note</span></article>
+      </div>
+    </section>
+
+    <section id="mapping" class="section-shell mapping-section">
+      <div class="section-heading narrow">
+        <p class="eyebrow">Technical mapping · plain language</p>
+        <h2>Built from the relevant Clio API surfaces, ready for real auth later</h2>
+        <p>I reviewed the Clio Grow and Clio Manage OpenAPI surfaces before mocking this, so the sample fields mirror what the real integration can read or write.</p>
+      </div>
+      <div class="mapping-grid">
+        <article><h3>Clio Grow</h3><p>Inbox leads, contacts, matters, status, projected value, hired date, <code>clio_id</code>.</p></article>
+        <article><h3>Clio Manage</h3><p>Matters, notes, tasks, activities, custom fields, webhooks.</p></article>
+        <article><h3>Microsoft Graph</h3><p>Teams transcript notifications, <code>.vtt</code> transcript retrieval, SharePoint/OneDrive report storage.</p></article>
+        <article><h3>Zapier</h3><p>Notifications, low-risk handoffs, approval-first note/task creation.</p></article>
+      </div>
+    </section>
+
+    <section class="section-shell roadmap-section" aria-label="First project roadmap">
+      <div class="section-heading narrow">
+        <p class="eyebrow">First month roadmap</p>
+        <h2>A practical path from visibility to safe automation</h2>
+      </div>
+      <div class="roadmap-grid">
+        <article><span>Week 1</span><strong>Read-only Grow + Manage sync</strong><p>Connect sample field mapping, normalize contacts/matters, and avoid writes while source-of-truth rules are confirmed.</p></article>
+        <article><span>Week 2</span><strong>Leadership dashboard</strong><p>Show intake conversion, matter status, projected value, and Grow→Manage link health.</p></article>
+        <article><span>Week 3</span><strong>Transcript scoring prototype</strong><p>Score Teams transcripts against the consult rubric with cited moments and coaching notes.</p></article>
+        <article><span>Week 4</span><strong>Safe write-backs + Zapier alerts</strong><p>Queue draft notes, tasks, and alerts for staff review—not silent matter-data changes.</p></article>
+      </div>
+    </section>
+
+    <section id="why-ben" class="section-shell why-section">
+      <div>
+        <p class="eyebrow">Why Ben</p>
+        <h2>Legal workflow context plus AI implementation depth</h2>
+      </div>
+      <div class="why-cards">
+        <article class="relevant-example"><strong>Relevant build example</strong><p>CrossExamine.AI turned messy legal files into attorney-ready timelines, evidence cards, and review workflows. Built solo in 9 weeks using a Rails-style backend, document extraction, LLM scoring/summarization, and a web UI.</p></article>
+        <article><strong>Former paralegal</strong><p>I understand legal handoffs, attorney-facing work product, and why details cannot get lost between intake and matter work.</p></article>
+        <article><strong>Plain-English technical partner</strong><p>I can explain API, automation, and AI scoring choices clearly to nontechnical legal stakeholders.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="section-shell footer">
+    <p><strong>Static GitHub Pages demo.</strong> No live auth, backend, real clients, real staff, or operational claims.</p>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
